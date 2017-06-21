@@ -1,8 +1,8 @@
 # Welcome to the Expense-Manager wiki!
 
 ## What is Expense Manager?
->In this era, people didn't know where there salary is gone. Always curious to know where they spend their whole salary, what items bought? ,how much total expense in this month? , how many items bought?.
- **Expense Manager** is the app which can list down the total items, total expenses.
+>In this era, people don't know where there income is going.We always curious to know where we spend our whole income, what items we bought? ,What's the total expense? , how many items we bought?.
+ **Expense Manager** is the app which can list down the total items, total expenses in quarterly, yearly, monthly even daywise.
 
 **Set Mysql sql_mode _ONLY_FULL_GROUP_BY = "";_**
 
