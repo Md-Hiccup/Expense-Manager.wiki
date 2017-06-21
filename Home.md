@@ -2,7 +2,7 @@
 
 ## What is Expense Manager?
 >In this era, people don't know where there income is going.We always curious to know where we spend our whole income, what items we bought? ,What's the total expense? , how many items we bought?.
- **Expense Manager** is the app which can list down the total items, total expenses in quarterly, yearly, monthly even daywise.
+ **Expense Manager** is the app which can list down the total items, total expenses in quarterly, yearly, monthly or even daywise.
 
 **Set Mysql sql_mode _ONLY_FULL_GROUP_BY = "";_**
 
